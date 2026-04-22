@@ -1,0 +1,6 @@
+{
+  "name": "State Machine Simulator",
+  "description": "Visualizes and simulates Spring State Machine transitions via Papyrus XMI and JSON logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
